@@ -1,13 +1,13 @@
 import requests
 from bs4 import BeautifulSoup
 import time
-import telegram
+from telegram import Bot
 
 # === Telegram setup ===
 BOT_TOKEN = "7528897652:AAGw8BftsuSQ5o_uhQbwEfbCDti0b5U-6cw"
 CHAT_ID = 5634337283  # numeric, no @
 
-bot = telegram.Bot(token=BOT_TOKEN)
+bot = Bot(token=BOT_TOKEN)
 URL = "https://agile-cliffs-23967.herokuapp.com/binance"
 
 def send_alert(symbol, net_vol):
